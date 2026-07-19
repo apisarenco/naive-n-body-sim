@@ -10,25 +10,44 @@ This is bad code. Don't use this in real games. It's O(n^2) complexity, and does
 
 * To show that it's easy, fast, and fun. Easy relatively speaking. If you're not comfortable with looping through lists while manipulating them, this might seem complex, but don't let that deter you from learning.
 
-* To show the power of Numba (go ahead, try it, comment it out)
+* To show the power of Rust
 
 * To show that pretty stuff doesn't have to be thousands of lines of code
 
 
 ## How to run?
 Clone this repository
-```
+
+```bash
 git clone https://github.com/apisarenco/naive-n-body-sim.git
 ```
 
-Install the dependencies using [pip](https://pip.pypa.io/en/stable/installing/) and the `requirements.txt` file within the repository. You might want to create and activate a [virtualenv](https://www.pythoncentral.io/how-to-install-virtualenv-python/) first.
+The project requires `uv` for python and project management, and a `rust` toolchain to compile the Rust code.
 
-```
-pip install -r requirements.txt
+### Install Rust
+
+The best way to manage Rust is through `rustup`: [https://rust-lang.org/tools/install/](https://rust-lang.org/tools/install/). Follow the link for the easy one-command installer.
+
+Then install and use the latest stable release of the Rust toolchain:
+
+```bash
+rustup toolchain install stable
 ```
 
-Run
+### Install `uv`
 
+[https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/) has a few easy ways to install `uv` for your OS. Once it is there, you're done.
+
+
+### Install the project
+
+```bash
+uv sync
 ```
-python main.py
+
+### Run
+
+```bash
+uv run python main.py
 ```
+
