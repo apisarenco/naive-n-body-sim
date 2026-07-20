@@ -4,7 +4,7 @@
 
 This is a naive algorithm that simulates attraction between objects dependent on their mass, plastic collisions, etc.
 
-This is bad code. Don't use this in real games. It's O(n^2) complexity, and doesn't leverage any linear algebra power. The only thing fast in it is pyglet, numba and a few simplifications in the computations.
+This is bad code. Don't use this in real games. It's O(n^2) complexity, and doesn't leverage any linear algebra power. The only thing fast in it is pyglet, Rust and a few simplifications in the computations.
 
 ## Why?
 
